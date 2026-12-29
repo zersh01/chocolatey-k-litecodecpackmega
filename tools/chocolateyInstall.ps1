@@ -1,10 +1,10 @@
 ﻿$packageName = 'k-litecodecpackmega'
 $installerType = 'exe'
-$url = 'https://files3.codecguide.com/K-Lite_Codec_Pack_2020_Mega.exe'
+$url = 'https://files3.codecguide.com/K-Lite_Codec_Pack_2030_Mega.exe'
 
 $silentArgs = '/VERYSILENT'
 
-$checksum = '2dd9b93e06416fbb8b504c0275011b73'
+$checksum = '91d1aa4aa0b17db2d3050e8ce4804d16'
 
 $checksumType = 'md5'
  
